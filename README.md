@@ -1,0 +1,1 @@
+# Hizmet-Takas-Privacy-Policy
